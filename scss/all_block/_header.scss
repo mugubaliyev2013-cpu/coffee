@@ -1,0 +1,73 @@
+.hero {
+    background-image: url("../../images/cofe.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    height: 600px;
+    @include tablet {
+        background-image: url("../../images/cofetablet.png");
+        height: 500px;
+    }
+    @include mobile {
+        background-image: url("../../images/cofemobile.png");
+        height: 500px;
+    }
+    &__info {
+        max-width: 493px;
+        width: 100%;
+        padding: 117px 0px 117px 85px;
+        @include tablet {
+            padding: 100px 0 0 58px;
+            max-width: 420px;
+        }
+        @include mobile {
+            max-width: 100%;
+            padding: 100px 24px;
+            text-align: center;
+        }
+    }
+    &__title {
+        font-weight: 900;
+        font-size: 56px;
+        line-height: 72px;
+        color: $text_color;
+        @include tablet {
+            font-size: 48px;
+            line-height: 48px;
+        }
+        @include mobile {
+            font-size: 40px;
+            line-height: 40px;
+        }
+    }
+    &__text {
+        font-size: 16px;
+        line-height: 26px;
+        color: $text_color;
+        opacity: 0.8;
+        padding: 32px 0 56px;
+        @include tablet {
+            font-size: 15px;
+            line-height: 25px;
+            padding: 24px 0 40px;
+        }
+        @include mobile {
+            padding: 24px 0 39px;
+        }
+    }
+    &__btn {
+        padding: 15px 31px;
+        border: none;
+        border-radius: 6px;
+        background-color: $card_color;
+        color: $text_color;
+        font-size: 18px;
+        font-weight: 900;
+        cursor: pointer;
+        transition: 0.3s;
+        &:hover {
+            background-color: $btn_hover;
+        }
+    }
+}

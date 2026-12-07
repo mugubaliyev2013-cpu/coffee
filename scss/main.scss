@@ -1,0 +1,29 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+@import "./all_block/mixin";
+@import "./all_block/variables";
+@import "./all_block/fonts";
+body {
+    font-family: "Barlow", sans-serif;
+    overflow-x: hidden;
+    background-color: #fefef7;
+}
+
+.container {
+    max-width: 1320px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px 20px;
+}
+
+@import "./all_block/navbar";
+@import "./all_block/header";
+@import "./all_block/colaktion";
+@import"./all_block/chose.us";
+@import"./all_block/works";
+@import "./all_block/footer";
